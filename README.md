@@ -464,15 +464,34 @@ The Graph Relationship Explorer makes the graph traversal visible to a non-techn
 
 Example:
 
-Arjun Sharma
-      ↓
-E-Commerce Platform
-      ↓
-Node.js
-      ↓
-Backend Developer
-      ↓
-CodeSphere
+┌──────────────┐
+│  CANDIDATE   │
+│ Arjun Sharma │
+└──────────────┘
+       │
+       ▼
+┌─────────────────────┐
+│       PROJECT       │
+│ E-Commerce Platform │
+└─────────────────────┘
+       │
+       ▼
+┌─────────────────────┐
+│        SKILL        │
+│ JavaScript / Node.js│
+└─────────────────────┘
+       │
+       ▼
+┌─────────────────────┐
+│         JOB         │
+│ Full Stack Developer│
+└─────────────────────┘
+       │
+       ▼
+┌─────────────────────┐
+│       COMPANY       │
+│      TechNova       │
+└─────────────────────┘
 
 The UI renders these graph relationships as connected visual cards.
 
@@ -529,35 +548,20 @@ Frontend:
 
 http://localhost:3000
 
-20. Screenshots
 
-Main Application
 
-Add final screenshot here.
-
-Candidate Details and Recommendations
-
-Add final screenshot here.
-
-Graph Relationship Explorer
-
-Add final screenshot here.
-
-21. Hosted Demo
+20. Hosted Demo
 
 Frontend:
 
-Add deployed frontend URL here.
+https://cognodb-job-graph.vercel.app
 
 Backend:
 
-Add deployed backend URL here.
+https://cognodb-job-graph-pv19.onrender.com
 
-22. Screen Recording
 
-Add final screen recording link here.
-
-23. Conclusion
+21. Conclusion
 
 This project demonstrates a complete graph-backed job recommendation application using CognoDB.
 
