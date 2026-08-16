@@ -378,6 +378,10 @@ Get Project-Based Recommendations
 
 GET /api/recommendations/:candidateId/projects
 
+Get Jobs Through Projects
+
+GET /api/recommendations/:candidateId/projects/jobs
+
 13. Frontend Setup
 
 Navigate to the frontend:
@@ -561,7 +565,38 @@ Backend:
 https://cognodb-job-graph-pv19.onrender.com
 
 
-21. Conclusion
+Deployment:
+
+Backend Deployment: Render
+
+Frontend Deployment: Vercel
+
+Source Code: GitHub
+
+21. Production Verification
+
+The deployed application was verified successfully.
+
+Frontend:
+https://cognodb-job-graph.vercel.app
+
+Backend:
+https://cognodb-job-graph-pv19.onrender.com
+
+Verified functionality:
+
+- Candidate listing
+- Job listing
+- Candidate selection
+- Candidate skills and projects
+- Skill-based recommendations
+- Project-based recommendations
+- Matching skill counts
+- Graph Relationship Explorer
+- Multiple candidate flows
+- Production API connectivity
+
+22. Conclusion
 
 This project demonstrates a complete graph-backed job recommendation application using CognoDB.
 
